@@ -1,0 +1,28 @@
+{
+  "experiment": "baseline",
+  "gpu": "Tesla T4",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "train_seed": 1,
+  "training_seconds": 4442,
+  "training_mean_reward": 1395.5,
+  "tensorboard_tag": "Training/mean_reward",
+  "checkpoint": "model_1000.pt",
+  "inference_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "successes": 9,
+  "episodes": 10,
+  "grasps": 10,
+  "success_distance_m": 0.05,
+  "inference_mean_reward": 1486.37
+}

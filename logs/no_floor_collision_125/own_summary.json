@@ -1,0 +1,35 @@
+{
+  "experiment": "no_floor_collision_125",
+  "platform": "Kaggle",
+  "gpu": "Tesla T4",
+  "packages": {
+    "torch": "2.16.0",
+    "jax": "0.6.2",
+    "playground": "0.1.0",
+    "mujoco": "3.5.0",
+    "rsl-rl-lib": "6.1.0"
+  },
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "train_seed": 1,
+  "training_seconds": 4322,
+  "training_mean_reward": 860.23,
+  "checkpoint": "model_1000.pt",
+  "inference_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "successes": 0,
+  "episodes": 10,
+  "grasps": 0,
+  "success_distance_m": 0.05,
+  "inference_mean_reward": 698.51
+}

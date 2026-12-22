@@ -1,0 +1,24 @@
+# Из результатов храним компактные данные для проверки отчёта.
+logs/**
+!logs/*/
+!logs/*/config.json
+!logs/*/reward_weights.json
+!logs/*/inference_10.csv
+!logs/*/*_summary.json
+!logs/.gitkeep
+/physical-ai-practice2-submission.zip
+
+# На всякий случай: чекпоинты и event-файлы где угодно
+*.pt
+*.pth
+events.out.tfevents.*
+
+# Скриншоты кривых кладём в assets/ (их коммитим)
+
+# Python / системное
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
